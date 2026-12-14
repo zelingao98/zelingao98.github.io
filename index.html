@@ -1,342 +1,679 @@
-<html>
-  <!-- * import party -->
+<!DOCTYPE html>
+<html lang="en">
   <head>
-    <meta http-equiv="content-type" content="text/html; charset=utf-8" />
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>Zelin Gao (Friday)</title>
-    <link href="./css/style.css" rel="stylesheet" media="all" type="text/css"/>
-    <link href="https://cdn.jsdelivr.net/gh/jpswalsh/academicons/css/academicons.min.css" rel="stylesheet"/>
-    <link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>🌸</text></svg>">
-    <script type="text/javascript" src="https://code.jquery.com/jquery-2.2.0.min.js"></script>
+    <link href="./css/style.css?v=36" rel="stylesheet" media="all" type="text/css" />
+    <link
+      href="https://cdn.jsdelivr.net/gh/jpswalsh/academicons/css/academicons.min.css"
+      rel="stylesheet"
+    />
+    <link
+      rel="icon"
+      href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>🌸</text></svg>"
+    />
     <script src="https://kit.fontawesome.com/57fb8d417e.js" crossorigin="anonymous"></script>
-    <script type="text/javascript">
-      window.onload = choosePic;
-      var myPix = new Array("./assets/self/gang.jpeg");
-      function choosePic() {
-        var randomNum = Math.floor(Math.random() * myPix.length);
-        document.getElementById("myPicture").src = myPix[randomNum];
-      }
-      function lastUpdate() {
-        var x = document.lastModified.substr(0, 10);
-        document.getElementById("demo").innerHTML = x;
-      }
-    </script>
   </head>
 
-  <body onload="lastUpdate()">
+  <body>
     <div class="content">
-      <div id="container">
-        <!-- * my personal link -->
-        <table>
-          <tbody>
-            <tr>
-              <!-- column one, is my self-portrait! -->
-              <td valign="middle">
-                <img 
-                id="portrait" 
-                src="./assets/self/gang.jpeg" 
-                style="float: left; margin-top: 60px; margin-left: 10px; margin-right: 20px; margin-bottom: 10px; border-radius: 10%;"
-                width="200px"/>
-              </td>
-              <!-- column two, is my info! -->
-              <td valign="middle">
-                <div id="DocInfo">
-                  <div id="intro">
-                    <h1 style="margin-bottom: 10px;"> Zelin Gao (Friday) 郜泽霖 </h1>
-                    <div style="margin-bottom: 10px;">
-                      <span class="fa fa-home" style="color: tomato; font-size: 20px">
-                        <a style="color: tomato" href="https://zh.wikipedia.org/wiki/%E5%8D%8E%E6%99%A8%E5%AE%87">
-                          Big Fan of 华晨宇 🔥欢迎回家🔥
-                        </a>
-                      </span>
-                    </div>
-                    <div style="margin-bottom: 10px;">
-                      <a href="mailto: zelingao98@gmail.com">
-                        <span class="fa fa-envelope" style="color: navy; font-size: 20px">
-                          <span style="font-family: Garamond Bold">
-                            zelingao98
-                          </span>
-                          <span class="fa fa-at" style="color: navy; font-size: 20px">
-                          </span>
-                          <span style="font-family: Garamond Bold">
-                            gmail.com
-                          </span>
-                        </span>
-                      </a>
-                    </div>
-                    <ul class="icon-list">
-                      <a style="color: black" href="https://scholar.google.com/citations?user=kvHYP9MAAAAJ&hl=en">
-                        <span class="ai ai-google-scholar fa-xl"></span>
-                      </a>
-                      <a style="color: black" href="https://github.com/zelingao98">
-                        <span class="fa-brands fa-github fa-xl"></span>
-                      </a>
-                      <a style="color: black" href="https://x.com/Friday_GaoZL">
-                        <span class="fa-brands fa-twitter fa-xl"></span>
-                      </a>
-                    </ul>
-                  </div>
-                </div>
-              </td>
-            </tr>
-          </tbody>
-        </table>
-        <!-- * my bio -->
-        <h1 style="margin-bottom: 10px;">Hi, I am Friday!</h1>
-        <hr>
-        <!-- segment line, above shows important message -->
-        <div style="color: black; margin-bottom: 10px; text-align: justify;">
-          I am a PhD student at <a style="font-weight: normal;" href="https://hkust.edu.hk/">HKUST</a>, supervised by <a style="font-weight: normal;" href="https://justimyhxu.github.io/">Prof. Yinghao Xu</a> <strong>(my academic idol!)</strong>.
-          I got M. Eng at <a style="font-weight: normal;" href="https://www.zju.edu.cn/">Zhejiang University</a>, where I was advised by <a style="font-weight: normal;" href="https://person.zju.edu.cn/en/zhangyu">Prof. Yu Zhang</a>.
-          I got my B. Eng at <a style="font-weight: normal;" href="https://www.jlu.edu.cn/">Jilin University</a>, where I spent 4 wonderful years.
-          My research interests lie in 3D computer vision, graphics, and generative models. 
-          My ultimate goal is to build world models that can perceive, interact with, and reason about physical environments.
-        </div>
-        <div style="background: linear-gradient(135deg, #fff9e6 0%, #fff3e0 100%); padding: 14px; border-radius: 10px; border-left: 4px solid tomato; margin: 15px 0;">
-          <strong style="color: tomato;">
-            💬 Feel free to contact me if you're feeling lost or going through a tough time. 
-            I'm happy to help as I've been in that situation before.
-          </strong>
-        </div>
+      <main id="container">
+        <!-- Personal Hero -->
+        <header class="hero">
+          <div class="portrait-wrap">
+            <img
+              id="portrait"
+              src="./assets/self/gang.jpg"
+              alt="Portrait of Zelin Gao"
+              width="200"
+              height="200"
+            />
+          </div>
 
-        <!-- * my recent news -->
-        <h1 style="margin-top: 30px; margin-bottom: 10px;">News</h1>
-        <div>
-          <div>
-            [2025.05] I have made my final decision for the future.
+          <div id="DocInfo">
+            <div id="intro">
+              <h1 class="hero-name">Zelin Gao (Friday) <span lang="zh-Hans">郜泽霖</span></h1>
+              <div class="hero-email">
+                <a href="mailto:zelingao98@gmail.com">
+                  <i class="fa-solid fa-envelope" aria-hidden="true"></i>
+                  <span>zelingao98@gmail.com</span>
+                </a>
+              </div>
+              <ul class="icon-list" aria-label="Academic and social profiles">
+                <li>
+                  <a
+                    href="https://scholar.google.com/citations?user=kvHYP9MAAAAJ&amp;hl=en"
+                    aria-label="Google Scholar"
+                    title="Google Scholar"
+                  >
+                    <i class="ai ai-google-scholar" aria-hidden="true"></i>
+                  </a>
+                </li>
+                <li>
+                  <a
+                    href="https://github.com/ZelinGao98"
+                    aria-label="GitHub"
+                    title="GitHub"
+                  >
+                    <i class="fab fa-github" aria-hidden="true"></i>
+                  </a>
+                </li>
+                <li>
+                  <a
+                    href="https://x.com/Zelin_Friday"
+                    aria-label="X (Twitter)"
+                    title="X (Twitter)"
+                  >
+                    <i class="fa-brands fa-x-twitter" aria-hidden="true"></i>
+                  </a>
+                </li>
+              </ul>
+            </div>
           </div>
-          <div>
-            [2025.04] I successfully lose weight! More than 40斤. Congratulations to myslef!
-          </div>
-        </div>
+        </header>
 
-        <!-- * my recent publication -->
-        <h1 style="margin-top: 30px; margin-bottom: 10px;">Selected Publications</h1>
-          <!-- warning -->
-          <div style="margin-bottom: 20px; color: #666;">
-            For full publication list, please visit my <a style="font-weight: normal;" href="https://scholar.google.com/citations?user=kvHYP9MAAAAJ&hl=en">Google Scholar</a>. (# denotes equal contribution)
+        <!-- Bio -->
+        <section class="section" aria-labelledby="bio-heading">
+          <h2 id="bio-heading" class="section-heading">Hi, I am Friday!</h2>
+          <hr />
+          <p class="bio-text">
+            I am a PhD student at <a href="https://hkust.edu.hk/">HKUST</a>, supervised by
+            <a href="https://justimyhxu.github.io/">Prof. Yinghao Xu</a>
+            (<strong>my academic idol!</strong>). I got M. Eng at
+            <a href="https://www.zju.edu.cn/english/">Zhejiang University</a>, where I was
+            advised by <a href="https://person.zju.edu.cn/en/zhangyu">Prof. Yu Zhang</a>. I got
+            my B. Eng at <a href="https://global.jlu.edu.cn/">Jilin University</a>, where I
+            spent 4 wonderful years. My research interests lie in 3D computer vision, graphics,
+            and generative models. My ultimate goal is to build world models that can perceive,
+            interact with, and reason about physical environments.
+          </p>
+          <!--
+          <aside class="warm-callout" aria-label="Personal note">
+            <strong>
+              💬 Feel free to <a href="mailto:zelingao98@gmail.com">contact me</a> if you're feeling lost or going through a tough time.
+              I'm happy to help as I've been in that situation before.
+            </strong>
+          </aside>
+          -->
+        </section>
+
+        <!-- News -->
+        <section class="section" aria-labelledby="news-heading">
+          <h2 id="news-heading" class="section-heading">News</h2>
+          <ul class="news-list">
+            <li>[2025.05] I have made my final decision for the future.</li>
+            <li>
+              [2025.04] I successfully lost weight! More than 40<span lang="zh-Hans">斤</span>. Congratulations to myself!
+            </li>
+          </ul>
+        </section>
+
+        <!-- Selected Publications -->
+        <section class="section section-publications" aria-labelledby="pub-heading">
+          <div class="section-header-row">
+            <h2 id="pub-heading" class="section-heading">Selected Publications</h2>
+            <a
+              class="section-header-link"
+              href="https://scholar.google.com/citations?user=kvHYP9MAAAAJ&amp;hl=en"
+              target="_blank"
+              rel="noopener"
+            >
+              <span>All on Google Scholar</span><span class="apple-chevron" aria-hidden="true">›</span>
+            </a>
           </div>
-          <!-- mix-forcing 2026 (featured) -->
-          <div class="pub-card" id="mix-forcing">
-            <a class="pub-card-image" href="./mixforcing/" aria-label="Visit the Mix Forcing project page">
-              <img src="./assets/teasers/mixforcing_2026.gif?v=2x" alt="A one-minute Mix Forcing rollout played at 2x speed" width="360" height="208" loading="lazy">
+          <p class="pub-subtitle"># denotes equal contribution</p>
+
+          <!-- mix-forcing 2026 -->
+          <article class="pub-card" id="mix-forcing">
+            <a
+              class="pub-card-image"
+              href="./mixforcing/"
+              aria-label="Visit the Mix Forcing project page"
+            >
+              <img
+                src="./assets/teasers/mixforcing_2026.gif?v=2x"
+                alt="A one-minute Mix Forcing rollout played at 2x speed"
+                width="360"
+                height="208"
+                decoding="async"
+              />
             </a>
             <div class="pub-card-content">
-              <span class="pub-card-title">Mix Forcing: Causal Pre-Training via Mixture Attention for Interactive World Models</span>
-              <div class="pub-card-venue">Under Review 2026</div>
+              <div class="pub-card-eyebrow">
+                <span class="venue-chip venue-chip-muted">Under Review 2026</span>
+              </div>
+              <h3 class="pub-card-title">
+                <a href="./mixforcing/">Mix Forcing: Causal Pre-Training via Mixture Attention for Interactive World Models</a>
+              </h3>
               <div class="pub-card-authors">
-                <u>Zelin Gao</u>,
-                <a style="font-weight: normal; color: black;" href="https://ken-ouyang.github.io/">Hao Ouyang</a>,
-                <a style="font-weight: normal; color: black;" href="https://scholar.google.com/citations?user=-ACBm-gAAAAJ&amp;hl=en">Jiapeng Zhu</a>,
-                <a style="font-weight: normal; color: black;" href="https://scholar.google.com/citations?user=VRsy9v8AAAAJ&amp;hl=en">Qiuyu Wang</a>,
-                <a style="font-weight: normal; color: black;" href="https://jingyechen.github.io/">Jingye Chen</a>,
-                <a style="font-weight: normal; color: black;" href="https://zliucz.github.io/">Zichen Liu</a>,
-                <a style="font-weight: normal; color: black;" href="https://scholar.google.com/citations?user=Hnh87z4AAAAJ&amp;hl=en">Xing Zhu</a>,
-                <a style="font-weight: normal; color: black;" href="https://shenyujun.github.io/">Yujun Shen</a>,
-                <a style="font-weight: normal; color: black;" href="https://justimyhxu.github.io/">Yinghao Xu</a>
+                <u class="author-self">Zelin Gao</u>,
+                <a href="https://ken-ouyang.github.io/">Hao Ouyang</a>,
+                <a href="https://scholar.google.com/citations?user=-ACBm-gAAAAJ&amp;hl=en">Jiapeng Zhu</a>,
+                <a href="https://scholar.google.com/citations?user=VRsy9v8AAAAJ&amp;hl=en">Qiuyu Wang</a>,
+                <a href="https://jingyechen.github.io/">Jingye Chen</a>,
+                <a href="https://zliucz.github.io/">Zichen Liu</a>,
+                <a href="https://scholar.google.com/citations?user=Hnh87z4AAAAJ&amp;hl=en">Xing Zhu</a>,
+                <a href="https://shenyujun.github.io/">Yujun Shen</a>,
+                <a href="https://justimyhxu.github.io/">Yinghao Xu</a>
               </div>
               <div class="pub-links">
-                <a class="btn-project" href="./mixforcing/">
-                  <i class="fas fa-home" aria-hidden="true"></i> Project Page
+                <a class="apple-cta-primary" href="./mixforcing/">Project Page</a>
+                <a class="apple-cta-link" href="https://arxiv.org/abs/2610.33589">
+                  <span>Paper</span><span class="apple-chevron" aria-hidden="true">›</span>
                 </a>
-                <a class="btn-paper" href="https://arxiv.org/abs/2610.33589">
-                  <i class="fas fa-file-alt"></i> Paper
-                </a>
-                <a class="btn-code" href="https://github.com/robbyant/lingbot-world-v2">
-                  <i class="fab fa-github" aria-hidden="true"></i> Code
+                <a class="apple-cta-link" href="https://github.com/robbyant/lingbot-world-v2">
+                  <span>Code</span><span class="apple-chevron" aria-hidden="true">›</span>
                 </a>
               </div>
             </div>
-          </div>
+          </article>
+
           <!-- lingbot-world-infinity 2026 -->
-          <div class="pub-card">
-            <div class="pub-card-image">
-              <img src="./assets/teasers/lingbotworld_infinity_2026.gif">
-            </div>
+          <article class="pub-card" id="lingbot-world-infinity">
+            <a
+              class="pub-card-image"
+              href="https://technology.robbyant.com/lingbot-world-v2"
+              aria-label="Visit the LingBot-World-Infinity project page"
+            >
+              <img
+                src="./assets/teasers/lingbotworld_infinity_2026.gif"
+                alt="LingBot-World-Infinity interactive world generation teaser"
+                width="400"
+                height="225"
+                loading="lazy"
+                decoding="async"
+              />
+            </a>
             <div class="pub-card-content">
-              <span class="pub-card-title">LingBot-World-Infinity: Infinite Worlds with Versatile Interactions</span>
-              <div class="pub-card-venue">Technical Report 2026</div>
+              <div class="pub-card-eyebrow">
+                <span class="venue-chip">Technical Report 2026</span>
+              </div>
+              <h3 class="pub-card-title">
+                <a href="https://technology.robbyant.com/lingbot-world-v2">LingBot-World-Infinity: Infinite Worlds with Versatile Interactions</a>
+              </h3>
               <div class="pub-card-authors">
-                <u>Zelin Gao</u>, 
-                <a style="font-weight: normal; color: black;" href="https://github.com/qiuyu96">Qiuyu Wang</a>,
-                <a style="font-weight: normal; color: black;" href="https://zhujiapeng.github.io/">Jiapeng Zhu</a>,
-                Jingye Chen, 
-                Zichen Liu, 
-                Qingyan Bai, 
-                Jiahao Wang, 
-                Yufeng Yuan, 
-                Hanlin Wang, 
-                Yichong Lu, 
-                Ka Leong Zheng, 
-                Haojie Zhang, 
-                Jian Gao, 
-                Tianrui Feng, 
-                Yuzheng Liu, 
-                Yao Yao, 
-                <a style="font-weight: normal; color: black;" href="https://justimyhxu.github.io/">Yinghao Xu</a>,
-                Xing Zhu, 
-                <a style="font-weight: normal; color: black;" href="https://shenyujun.github.io/">Yujun Shen</a>,
-                <a style="font-weight: normal; color: black;" href="https://ken-ouyang.github.io/">Hao Ouyang</a>
+                <u class="author-self">Zelin Gao</u>,
+                <a href="https://github.com/qiuyu96">Qiuyu Wang</a>,
+                <a href="https://zhujiapeng.github.io/">Jiapeng Zhu</a>,
+                Jingye Chen,
+                Zichen Liu,
+                Qingyan Bai,
+                Jiahao Wang,
+                Yufeng Yuan,
+                Hanlin Wang,
+                Yichong Lu,
+                Ka Leong Zheng,
+                Haojie Zhang,
+                Jian Gao,
+                Tianrui Feng,
+                Yuzheng Liu,
+                Yao Yao,
+                <a href="https://justimyhxu.github.io/">Yinghao Xu</a>,
+                Xing Zhu,
+                <a href="https://shenyujun.github.io/">Yujun Shen</a>,
+                <a href="https://ken-ouyang.github.io/">Hao Ouyang</a>
               </div>
               <div class="pub-links">
-                <a class="btn-project" href="https://technology.robbyant.com/lingbot-world-v2">
-                  <i class="fas fa-home"></i> Project Page
+                <a class="apple-cta-primary" href="https://technology.robbyant.com/lingbot-world-v2">Project Page</a>
+                <a class="apple-cta-link" href="https://arxiv.org/abs/2607.07534">
+                  <span>Paper</span><span class="apple-chevron" aria-hidden="true">›</span>
                 </a>
-                <a class="btn-paper" href="https://arxiv.org/abs/2607.07534">
-                  <i class="fas fa-file-alt"></i> Paper
-                </a>
-                <a class="btn-code" href="https://github.com/Robbyant/lingbot-world-v2">
-                  <i class="fab fa-github"></i> Code
+                <a class="apple-cta-link" href="https://github.com/Robbyant/lingbot-world-v2">
+                  <span>Code</span><span class="apple-chevron" aria-hidden="true">›</span>
                 </a>
               </div>
             </div>
-          </div>
-          <!-- lingbot-world -->
-          <div class="pub-card">
-          <div class="pub-card-image">
-            <img src="./assets/teasers/lingbotworld_2026.gif">
-          </div>
-          <div class="pub-card-content">
-            <span class="pub-card-title">LingBot-World: Advancing Open-source World Models</span>
-            <div class="pub-card-venue">Technical Report 2026</div>
-            <div class="pub-card-authors">
-              <u>Zelin Gao</u>, 
-              <a style="font-weight: normal; color: black;" href="https://github.com/qiuyu96">Qiuyu Wang</a>,
-              <a style="font-weight: normal; color: black;" href="https://zengyh1900.github.io/">Yanhong Zeng</a>,
-              <a style="font-weight: normal; color: black;" href="https://zhujiapeng.github.io/">Jiapeng Zhu</a>,
-              <a style="font-weight: normal; color: black;" href="https://felixcheng97.github.io/">Ka Leong Cheng</a>,
-              Yixuan Li, 
-              Hanlin Wang, 
-              <a style="font-weight: normal; color: black;" href="https://justimyhxu.github.io/">Yinghao Xu</a>,
-              Shuailei Ma, 
-              Yihang Chen, 
-              Jie Liu, 
-              Yansong Cheng, 
-              Yao Yao, 
-              Jiayi Zhu, 
-              Yihao Meng, 
-              Kecheng Zheng, 
-              Qingyan Bai, 
-              Jingye Chen, 
-              Zehong Shen, 
-              Yue Yu, 
-              Xing Zhu, 
-              <a style="font-weight: normal; color: black;" href="https://shenyujun.github.io/">Yujun Shen</a>,
-              <a style="font-weight: normal; color: black;" href="https://ken-ouyang.github.io/">Hao Ouyang</a>
+          </article>
+
+          <!-- lingbot-world 2026 -->
+          <article class="pub-card" id="lingbot-world">
+            <a
+              class="pub-card-image"
+              href="https://technology.robbyant.com/lingbot-world"
+              aria-label="Visit the LingBot-World project page"
+            >
+              <img
+                src="./assets/teasers/lingbotworld_2026.gif"
+                alt="LingBot-World open-source world model teaser"
+                width="800"
+                height="450"
+                loading="lazy"
+                decoding="async"
+              />
+            </a>
+            <div class="pub-card-content">
+              <div class="pub-card-eyebrow">
+                <span class="venue-chip">Technical Report 2026</span>
+              </div>
+              <h3 class="pub-card-title">
+                <a href="https://technology.robbyant.com/lingbot-world">LingBot-World: Advancing Open-source World Models</a>
+              </h3>
+              <div class="pub-card-authors">
+                <u class="author-self">Zelin Gao</u>,
+                <a href="https://github.com/qiuyu96">Qiuyu Wang</a>,
+                <a href="https://zengyh1900.github.io/">Yanhong Zeng</a>,
+                <a href="https://zhujiapeng.github.io/">Jiapeng Zhu</a>,
+                <a href="https://felixcheng97.github.io/">Ka Leong Cheng</a>,
+                Yixuan Li,
+                Hanlin Wang,
+                <a href="https://justimyhxu.github.io/">Yinghao Xu</a>,
+                Shuailei Ma,
+                Yihang Chen,
+                Jie Liu,
+                Yansong Cheng,
+                Yao Yao,
+                Jiayi Zhu,
+                Yihao Meng,
+                Kecheng Zheng,
+                Qingyan Bai,
+                Jingye Chen,
+                Zehong Shen,
+                Yue Yu,
+                Xing Zhu,
+                <a href="https://shenyujun.github.io/">Yujun Shen</a>,
+                <a href="https://ken-ouyang.github.io/">Hao Ouyang</a>
+              </div>
+              <div class="pub-links">
+                <a class="apple-cta-primary" href="https://technology.robbyant.com/lingbot-world">Project Page</a>
+                <a class="apple-cta-link" href="https://arxiv.org/abs/2601.20540">
+                  <span>Paper</span><span class="apple-chevron" aria-hidden="true">›</span>
+                </a>
+                <a class="apple-cta-link" href="https://github.com/Robbyant/lingbot-world">
+                  <span>Code</span><span class="apple-chevron" aria-hidden="true">›</span>
+                </a>
+              </div>
             </div>
-            <div class="pub-links">
-              <a class="btn-project" href="https://technology.robbyant.com/lingbot-world">
-                <i class="fas fa-home"></i> Project Page
-              </a>
-              <a class="btn-paper" href="https://arxiv.org/abs/2601.20540">
-                <i class="fas fa-file-alt"></i> Paper
-              </a>
-              <a class="btn-code" href="https://github.com/Robbyant/lingbot-world">
-                <i class="fab fa-github"></i> Code
-              </a>
+          </article>
+
+          <!-- lingbot-va 2026 -->
+          <article class="pub-card" id="lingbot-va">
+            <a
+              class="pub-card-image"
+              href="https://technology.robbyant.com/lingbot-va"
+              aria-label="Visit the LingBot-VA project page"
+            >
+              <img
+                src="./assets/teasers/lingbotva_2026.gif"
+                alt="LingBot-VA causal world modeling for robot control teaser"
+                width="400"
+                height="225"
+                loading="lazy"
+                decoding="async"
+              />
+            </a>
+            <div class="pub-card-content">
+              <div class="pub-card-eyebrow">
+                <span class="venue-chip">Technical Report 2026</span>
+              </div>
+              <h3 class="pub-card-title">
+                <a href="https://technology.robbyant.com/lingbot-va">LingBot-VA: Causal World Modeling for Robot Control</a>
+              </h3>
+              <div class="pub-card-authors">
+                Lin Li,
+                <a href="https://zqh0253.github.io/">Qihang Zhang</a>,
+                <a href="https://ymluo1214.github.io/">Yiming Luo</a>,
+                Shuai Yang,
+                Ruilin Wang,
+                Fei Han,
+                Mingrui Yu,
+                <u class="author-self">Zelin Gao</u>,
+                <a href="https://xuenan.net/">Nan Xue</a>,
+                Xing Zhu,
+                <a href="https://shenyujun.github.io/">Yujun Shen</a>,
+                <a href="https://justimyhxu.github.io/">Yinghao Xu</a>
+              </div>
+              <div class="pub-links">
+                <a class="apple-cta-primary" href="https://technology.robbyant.com/lingbot-va">Project Page</a>
+                <a class="apple-cta-link" href="https://arxiv.org/abs/2601.21998">
+                  <span>Paper</span><span class="apple-chevron" aria-hidden="true">›</span>
+                </a>
+                <a class="apple-cta-link" href="https://github.com/Robbyant/lingbot-va">
+                  <span>Code</span><span class="apple-chevron" aria-hidden="true">›</span>
+                </a>
+              </div>
             </div>
-          </div>
-        </div>
-        <!-- lingbot-va 2026 -->
-        <div class="pub-card">
-          <div class="pub-card-image">
-            <img src="./assets/teasers/lingbotva_2026.gif">
-          </div>
-          <div class="pub-card-content">
-            <span class="pub-card-title">LingBot-VA: Causal World Modeling for Robot Control</span>
-            <div class="pub-card-venue">Technical Report 2026</div>
-            <div class="pub-card-authors">
-              Lin Li, 
-              <a style="font-weight: normal; color: black;" href="https://zqh0253.github.io/">Qihang Zhang</a>,
-              <a style="font-weight: normal; color: black;" href="https://ymluo1214.github.io/">Yiming Luo</a>,
-              Shuai Yang, 
-              Ruilin Wang, 
-              Fei Han, 
-              Mingrui Yu, 
-              <u>Zelin Gao</u>, 
-              <a style="font-weight: normal; color: black;" href="https://xuenan.net/">Nan Xue</a>,
-              Xing Zhu, 
-              <a style="font-weight: normal; color: black;" href="https://shenyujun.github.io/">Yujun Shen</a>,
-              <a style="font-weight: normal; color: black;" href="https://justimyhxu.github.io/">Yinghao Xu</a>
+          </article>
+
+          <!-- sap3d cvpr2024 -->
+          <article class="pub-card" id="sap3d">
+            <a
+              class="pub-card-image"
+              href="https://sap3d.github.io/"
+              aria-label="Visit the SAP3D project page"
+            >
+              <img
+                src="./assets/teasers/spa3d_cvpr2024_preview.png"
+                alt="SAP3D multi-view 3D reconstruction diagram"
+                width="1077"
+                height="950"
+                loading="lazy"
+                decoding="async"
+              />
+            </a>
+            <div class="pub-card-content">
+              <div class="pub-card-eyebrow">
+                <span class="venue-chip">CVPR 2024</span>
+                <span class="venue-chip venue-chip-highlight">Highlight</span>
+              </div>
+              <h3 class="pub-card-title">
+                <a href="https://sap3d.github.io/">SAP3D: The More You See in 2D, the More You Perceive in 3D</a>
+              </h3>
+              <div class="pub-card-authors">
+                Xinyang Han#,
+                <u class="author-self">Zelin Gao#</u>,
+                <a href="https://people.eecs.berkeley.edu/~kanazawa/">Angjoo Kanazawa</a>,
+                <a href="https://shubham-goel.github.io/">Shubham Goel</a>,
+                <a href="https://yossigandelsman.github.io/">Yossi Gandelsman</a>
+              </div>
+              <div class="pub-links">
+                <a class="apple-cta-primary" href="https://sap3d.github.io/">Project Page</a>
+                <a class="apple-cta-link" href="https://arxiv.org/abs/2404.03652">
+                  <span>Paper</span><span class="apple-chevron" aria-hidden="true">›</span>
+                </a>
+                <a class="apple-cta-link" href="https://github.com/sap3d/Sap3D">
+                  <span>Code</span><span class="apple-chevron" aria-hidden="true">›</span>
+                </a>
+              </div>
             </div>
-            <div class="pub-links">
-              <a class="btn-project" href="https://technology.robbyant.com/lingbot-va">
-                <i class="fas fa-home"></i> Project Page
-              </a>
-              <a class="btn-paper" href="https://arxiv.org/abs/2601.21998">
-                <i class="fas fa-file-alt"></i> Paper
-              </a>
-              <a class="btn-code" href="https://github.com/Robbyant/lingbot-va">
-                <i class="fab fa-github"></i> Code
-              </a>
+          </article>
+
+          <!-- ape_nerf iccv2023 -->
+          <article class="pub-card" id="ape-nerf">
+            <a
+              class="pub-card-image"
+              href="https://openaccess.thecvf.com/content/ICCV2023/papers/Gao_Adaptive_Positional_Encoding_for_Bundle-Adjusting_Neural_Radiance_Fields_ICCV_2023_paper.pdf"
+              aria-label="Read the Adaptive Positional Encoding ICCV 2023 paper"
+            >
+              <img
+                src="./assets/teasers/apenerf_iccv2023.gif"
+                alt="Adaptive Positional Encoding for Bundle-Adjusting NeRF teaser"
+                width="400"
+                height="305"
+                loading="lazy"
+                decoding="async"
+              />
+            </a>
+            <div class="pub-card-content">
+              <div class="pub-card-eyebrow">
+                <span class="venue-chip">ICCV 2023</span>
+              </div>
+              <h3 class="pub-card-title">
+                <a href="https://openaccess.thecvf.com/content/ICCV2023/papers/Gao_Adaptive_Positional_Encoding_for_Bundle-Adjusting_Neural_Radiance_Fields_ICCV_2023_paper.pdf">Adaptive Positional Encoding for Bundle-Adjusting Neural Radiance Fields</a>
+              </h3>
+              <div class="pub-card-authors">
+                <u class="author-self">Zelin Gao</u>,
+                <a href="https://weichnn.github.io/">Weichen Dai</a>,
+                <a href="https://person.zju.edu.cn/en/zhangyu">Yu Zhang</a>
+              </div>
+              <div class="pub-links">
+                <a
+                  class="apple-cta-primary"
+                  href="https://openaccess.thecvf.com/content/ICCV2023/papers/Gao_Adaptive_Positional_Encoding_for_Bundle-Adjusting_Neural_Radiance_Fields_ICCV_2023_paper.pdf"
+                >
+                  Paper
+                </a>
+              </div>
             </div>
-          </div>
-        </div>
-        <!-- sap3d cvpr2024 -->
-        <div class="pub-card">
-          <div class="pub-card-image">
-            <img src="./assets/teasers/spa3d_cvpr2024.png">
-          </div>
-          <div class="pub-card-content">
-            <span class="pub-card-title">SAP3D: The More You See in 2D, the More You Perceive in 3D</span>
-            <div class="pub-card-venue">CVPR 2024 <strong style="color: brown">[Highlight]</strong></div>
-            <div class="pub-card-authors">
-              Xinyang Han#,
-              <u>Zelin Gao#</u>,
-              <a style="font-weight: normal; color: black;" href="https://people.eecs.berkeley.edu/~kanazawa/">Angjoo Kanazawa</a>,
-              <a style="font-weight: normal; color: black;" href="https://shubham-goel.github.io/">Shubham Goel</a>,
-              <a style="font-weight: normal; color: black;" href="https://yossigandelsman.github.io/">Yossi Gandelsman</a>
-            </div>
-            <div class="pub-links">
-              <a class="btn-project" href="https://sap3d.github.io/">
-                <i class="fas fa-home"></i> Project Page
-              </a>
-              <a class="btn-paper" href="https://arxiv.org/abs/2404.03652">
-                <i class="fas fa-file-alt"></i> Paper
-              </a>
-              <a class="btn-code" href="https://github.com/sap3d/Sap3D">
-                <i class="fab fa-github"></i> Code
-              </a>
-            </div>
-          </div>
-        </div>
-        <!-- ape_nerf iccv2023 -->
-        <div class="pub-card">
-          <div class="pub-card-image">
-            <img src="./assets/teasers/apenerf_iccv2023.gif">
-          </div>
-          <div class="pub-card-content">
-            <span class="pub-card-title">Adaptive Positional Encoding for Bundle-Adjusting Neural Radiance Fields</span>
-            <div class="pub-card-venue">ICCV 2023</div>
-            <div class="pub-card-authors">
-              <u>Zelin Gao</u>,
-              <a style="font-weight: normal; color: black;" href="https://weichnn.github.io/">Weichen Dai</a>,
-              <a style="font-weight: normal; color: black;" href="https://person.zju.edu.cn/en/zhangyu">Yu Zhang</a>
-            </div>
-            <div class="pub-links">
-              <a class="btn-paper" href="https://openaccess.thecvf.com/content/ICCV2023/papers/Gao_Adaptive_Positional_Encoding_for_Bundle-Adjusting_Neural_Radiance_Fields_ICCV_2023_paper.pdf">
-                <i class="fas fa-file-alt"></i> Paper
-              </a>
-            </div>
-          </div>
-        </div>
-        <!-- * update info -->
-        <div align="center">
-          <div>
-            <script
-              type="text/javascript"
-              src="//rf.revolvermaps.com/0/0/6.js?i=5defqxh6kgm&amp;m=1&amp;c=ff0000&amp;cr1=ffffff&amp;f=ubuntu&amp;l=0&amp;s=300&amp;bv=100&amp;hi=20"
-              async="async"
-            ></script>
-          </div>
-          <strong>
-            <p style="text-align: right; margin-bottom: 0px; font-size: smaller;">
-              Take your time! 
-              Every step you take counts and shapes who you are. 
+          </article>
+        </section>
+
+        <!-- Footer -->
+        <footer class="site-footer">
+          <p class="footer-quote">
+            <strong>
+              Take your time! Every step you take counts and shapes who you are.
               Please enjoy the ride, embrace the detours, and be HAPPY. 🌻
-            </p>
-          </strong>
+            </strong>
+          </p>
+        </footer>
+      </main>
+    </div>
+
+    <!-- Apple Liquid Glass Floating Mars Music Widget -->
+    <aside
+      class="mars-glass"
+      id="mars-pill"
+      aria-label="向阳而生 (日出 Live) 背景音乐，点击切换播放或暂停"
+      title="点击播放 / 暂停《向阳而生》"
+    >
+      <div class="mars-bg-cover" aria-hidden="true"></div>
+      <audio
+        id="mars-bgm"
+        src="./assets/audio/xiangyang-sunrise.m4a"
+        preload="metadata"
+        loop
+        autoplay
+      ></audio>
+
+      <button
+        type="button"
+        class="mars-collapse-btn"
+        id="mars-collapse-btn"
+        aria-label="Collapse music player"
+        aria-expanded="true"
+        title="收起"
+      >
+        <svg viewBox="0 0 20 20" aria-hidden="true">
+          <path
+            d="M6 10h8"
+            fill="none"
+            stroke="currentColor"
+            stroke-width="2"
+            stroke-linecap="round"
+          />
+        </svg>
+      </button>
+
+      <div class="mars-glass-main">
+        <button
+          type="button"
+          class="mars-art-badge"
+          id="mars-play-trigger"
+          aria-label="Play or pause 向阳而生 (日出 Live)"
+          aria-pressed="false"
+        >
+          <span class="mars-eq" aria-hidden="true">
+            <i></i><i></i><i></i>
+          </span>
+          <svg class="mars-note-icon" viewBox="0 0 24 24" aria-hidden="true">
+            <path
+              fill="currentColor"
+              d="M12 3v10.55A4 4 0 1 0 14 17V7h5V3h-7Z"
+            />
+          </svg>
+        </button>
+
+        <div class="mars-meta">
+          <div class="mars-track-row">
+            <span class="mars-track-title" lang="zh-Hans">向阳而生</span>
+            <span class="mars-track-sub" id="mars-status" lang="zh-Hans">日出 Live</span>
+          </div>
+          <a
+            class="mars-fan-link"
+            href="https://zh.wikipedia.org/wiki/%E5%8D%8E%E6%99%A8%E5%AE%87"
+            target="_blank"
+            rel="noopener"
+            title="查看华晨宇介绍"
+          >
+            <span class="mars-fan-line">Big Fan of <span lang="zh-Hans">华晨宇</span></span>
+            <span class="mars-home-line" lang="zh-Hans">欢迎回家 <span class="mars-arrow" aria-hidden="true">↗</span></span>
+          </a>
         </div>
       </div>
-    </div>
+
+      <div
+        class="mars-slider"
+        id="mars-slider"
+        role="slider"
+        tabindex="0"
+        aria-label="Playback progress"
+        aria-valuemin="0"
+        aria-valuemax="100"
+        aria-valuenow="0"
+      >
+        <div class="mars-slider-track">
+          <div class="mars-slider-fill" id="mars-progress-fill"></div>
+        </div>
+      </div>
+    </aside>
+
+    <script>
+      (function () {
+        var pill = document.getElementById('mars-pill');
+        var audio = document.getElementById('mars-bgm');
+        var playTrigger = document.getElementById('mars-play-trigger');
+        var collapseBtn = document.getElementById('mars-collapse-btn');
+        var statusEl = document.getElementById('mars-status');
+        var slider = document.getElementById('mars-slider');
+        var progressFill = document.getElementById('mars-progress-fill');
+        if (!pill || !audio) return;
+
+        var TARGET_VOL = 0.34;
+        var userPaused = false;
+        var unlockBound = false;
+        var fadeTimer = null;
+
+        if ('mediaSession' in navigator && typeof MediaMetadata === 'function') {
+          try {
+            navigator.mediaSession.metadata = new MediaMetadata({
+              title: '向阳而生 (日出 Live)',
+              artist: '华晨宇',
+              album: '火星演唱会',
+              artwork: [
+                { src: './assets/audio/xiangyang-cover.jpg', sizes: '500x500', type: 'image/jpeg' }
+              ]
+            });
+          } catch (e) {}
+        }
+
+        function fadeInAudio() {
+          window.clearInterval(fadeTimer);
+          audio.volume = 0.02;
+          var steps = 16;
+          var i = 0;
+          fadeTimer = window.setInterval(function () {
+            i += 1;
+            audio.volume = Math.min(TARGET_VOL, (TARGET_VOL * i) / steps);
+            if (i >= steps) window.clearInterval(fadeTimer);
+          }, 45);
+        }
+
+        function setUI(state) {
+          var playing = state === 'playing';
+          pill.classList.toggle('is-playing', playing);
+          pill.classList.toggle('is-waiting', state === 'waiting');
+          if (playTrigger) playTrigger.setAttribute('aria-pressed', playing ? 'true' : 'false');
+          if (statusEl) {
+            if (state === 'playing') statusEl.textContent = '日出 Live';
+            else if (state === 'waiting') statusEl.textContent = '点击播放';
+            else statusEl.textContent = '已暂停';
+          }
+        }
+
+        function unbindUnlock() {
+          if (!unlockBound) return;
+          unlockBound = false;
+          window.removeEventListener('pointerdown', handleFirstGesture, true);
+          window.removeEventListener('keydown', handleFirstGesture, true);
+        }
+
+        function handleFirstGesture(e) {
+          if (userPaused) {
+            unbindUnlock();
+            return;
+          }
+          if (pill.contains(e.target)) {
+            unbindUnlock();
+            return;
+          }
+          unbindUnlock();
+          startPlayback(true);
+        }
+
+        function bindUnlock() {
+          if (unlockBound || userPaused) return;
+          unlockBound = true;
+          window.addEventListener('pointerdown', handleFirstGesture, { capture: true, passive: true });
+          window.addEventListener('keydown', handleFirstGesture, { capture: true });
+        }
+
+        function startPlayback(withFade) {
+          audio.volume = withFade ? 0.02 : TARGET_VOL;
+          var p = audio.play();
+          if (p && typeof p.then === 'function') {
+            p.then(function () {
+              unbindUnlock();
+              if (withFade) fadeInAudio();
+              setUI('playing');
+            }).catch(function () {
+              setUI('waiting');
+              bindUnlock();
+            });
+          } else {
+            if (withFade) fadeInAudio();
+            setUI('playing');
+          }
+        }
+
+        function togglePlay() {
+          if (audio.paused) {
+            userPaused = false;
+            startPlayback(true);
+          } else {
+            userPaused = true;
+            unbindUnlock();
+            window.clearInterval(fadeTimer);
+            audio.pause();
+            setUI('paused');
+          }
+        }
+
+        pill.addEventListener('click', function (e) {
+          if (e.target.closest('a, #mars-slider, #mars-collapse-btn')) return;
+          if (pill.classList.contains('is-collapsed')) {
+            pill.classList.remove('is-collapsed');
+            if (collapseBtn) collapseBtn.setAttribute('aria-expanded', 'true');
+            return;
+          }
+          togglePlay();
+        });
+
+        if (collapseBtn) {
+          collapseBtn.addEventListener('click', function (e) {
+            e.stopPropagation();
+            pill.classList.add('is-collapsed');
+            collapseBtn.setAttribute('aria-expanded', 'false');
+          });
+        }
+
+        if (slider) {
+          slider.addEventListener('click', function (e) {
+            e.stopPropagation();
+            if (!audio.duration || !isFinite(audio.duration)) return;
+            var rect = slider.getBoundingClientRect();
+            var ratio = Math.min(1, Math.max(0, (e.clientX - rect.left) / rect.width));
+            audio.currentTime = ratio * audio.duration;
+          });
+        }
+
+        audio.addEventListener('timeupdate', function () {
+          if (!progressFill || !audio.duration || !isFinite(audio.duration)) return;
+          var pct = Math.min(100, Math.max(0, (audio.currentTime / audio.duration) * 100));
+          progressFill.style.width = pct.toFixed(2) + '%';
+          if (slider) slider.setAttribute('aria-valuenow', String(Math.round(pct)));
+        });
+
+        audio.addEventListener('pause', function () {
+          if (userPaused) setUI('paused');
+        });
+
+        audio.addEventListener('play', function () {
+          setUI('playing');
+        });
+
+        startPlayback(true);
+      })();
+    </script>
   </body>
 </html>
