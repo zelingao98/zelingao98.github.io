@@ -146,7 +146,34 @@ main .section-card .section-intro > p:last-child { max-width: 900px; margin-top:
 .hero h1 { margin: 0 0 18px; font-size: clamp(62px, 7vw, 88px); font-weight: 700; letter-spacing: -1.5px; color: var(--ink); }
 .hero h1 > span { color: var(--accent-fill); }
 .hero-subtitle { width: max-content; max-width: 100%; margin-inline: auto; white-space: nowrap; font-size: min(27px, calc((100vw - 48px) / 33)); line-height: 1.45; letter-spacing: 0; color: var(--ink); }
-.project-lineage { margin: 14px 0 0; color: var(--muted); font-size: 15px; line-height: 1.7; text-wrap: balance; }
+.project-lineage { display: flex; flex-wrap: wrap; align-items: center; justify-content: center; gap: 6px 10px; margin: 16px 0 0; color: var(--muted); font-size: 15px; line-height: 1.7; text-wrap: balance; }
+.project-lineage .venue-chip {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  padding: 2px 10px 2px 8.5px;
+  border-radius: 6px;
+  font-size: 13.5px;
+  font-weight: 700;
+  line-height: 1.35;
+  color: #005bb8;
+  background: linear-gradient(160deg, rgba(236, 245, 255, 0.86) 0%, rgba(218, 236, 255, 0.6) 100%);
+  border: 1px solid rgba(255, 255, 255, 0.92);
+  box-shadow:
+    inset 0 1px 1px rgba(255, 255, 255, 0.95),
+    0 0 0 0.75px rgba(0, 102, 204, 0.16),
+    0 2px 6px -2px rgba(0, 102, 204, 0.1);
+}
+.project-lineage .venue-chip::before {
+  content: '';
+  width: 5px;
+  height: 5px;
+  border-radius: 50%;
+  flex-shrink: 0;
+  background: #0071e3;
+  box-shadow: 0 0 0 2px rgba(0, 113, 227, 0.16);
+}
+.lineage-sep { color: rgba(29, 29, 31, 0.28); }
 .project-lineage a { color: var(--accent); font-weight: 500; text-decoration: none; white-space: nowrap; transition: color .3s ease; }
 .project-lineage a:hover { color: var(--ink); }
 .project-lineage a span { display: inline-block; margin-left: 2px; font-size: 13px; }
