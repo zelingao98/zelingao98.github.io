@@ -608,9 +608,11 @@ hr {
   text-decoration: none;
 }
 
-#mix-forcing .pub-card-title {
-  white-space: nowrap;
-  font-size: min(18.6px, 2.7cqi);
+@container (min-width: 600px) {
+  #mix-forcing .pub-card-title {
+    white-space: nowrap;
+    font-size: min(18.6px, 2.7cqi);
+  }
 }
 
 .pub-card-authors {
@@ -1191,6 +1193,11 @@ hr {
     width: 100%;
     max-width: 360px;
     margin-right: 0;
+  }
+
+  .pub-card-content {
+    flex: none;
+    width: 100%;
   }
 }
 

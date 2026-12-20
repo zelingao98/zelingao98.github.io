@@ -4,7 +4,7 @@
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>Zelin Gao (Friday)</title>
-    <link href="./css/style.css?v=36" rel="stylesheet" media="all" type="text/css" />
+    <link href="./css/style.css?v=37" rel="stylesheet" media="all" type="text/css" />
     <link
       href="https://cdn.jsdelivr.net/gh/jpswalsh/academicons/css/academicons.min.css"
       rel="stylesheet"
@@ -443,7 +443,6 @@
         src="./assets/audio/xiangyang-sunrise.m4a"
         preload="metadata"
         loop
-        autoplay
       ></audio>
 
       <button
@@ -530,8 +529,6 @@
         if (!pill || !audio) return;
 
         var TARGET_VOL = 0.34;
-        var userPaused = false;
-        var unlockBound = false;
         var fadeTimer = null;
 
         if ('mediaSession' in navigator && typeof MediaMetadata === 'function') {
@@ -562,40 +559,12 @@
         function setUI(state) {
           var playing = state === 'playing';
           pill.classList.toggle('is-playing', playing);
-          pill.classList.toggle('is-waiting', state === 'waiting');
+          pill.classList.remove('is-waiting');
           if (playTrigger) playTrigger.setAttribute('aria-pressed', playing ? 'true' : 'false');
           if (statusEl) {
-            if (state === 'playing') statusEl.textContent = '日出 Live';
-            else if (state === 'waiting') statusEl.textContent = '点击播放';
-            else statusEl.textContent = '已暂停';
+            if (state === 'paused') statusEl.textContent = '已暂停';
+            else statusEl.textContent = '日出 Live';
           }
-        }
-
-        function unbindUnlock() {
-          if (!unlockBound) return;
-          unlockBound = false;
-          window.removeEventListener('pointerdown', handleFirstGesture, true);
-          window.removeEventListener('keydown', handleFirstGesture, true);
-        }
-
-        function handleFirstGesture(e) {
-          if (userPaused) {
-            unbindUnlock();
-            return;
-          }
-          if (pill.contains(e.target)) {
-            unbindUnlock();
-            return;
-          }
-          unbindUnlock();
-          startPlayback(true);
-        }
-
-        function bindUnlock() {
-          if (unlockBound || userPaused) return;
-          unlockBound = true;
-          window.addEventListener('pointerdown', handleFirstGesture, { capture: true, passive: true });
-          window.addEventListener('keydown', handleFirstGesture, { capture: true });
         }
 
         function startPlayback(withFade) {
@@ -603,12 +572,10 @@
           var p = audio.play();
           if (p && typeof p.then === 'function') {
             p.then(function () {
-              unbindUnlock();
               if (withFade) fadeInAudio();
               setUI('playing');
             }).catch(function () {
-              setUI('waiting');
-              bindUnlock();
+              setUI('idle');
             });
           } else {
             if (withFade) fadeInAudio();
@@ -618,11 +585,8 @@
 
         function togglePlay() {
           if (audio.paused) {
-            userPaused = false;
             startPlayback(true);
           } else {
-            userPaused = true;
-            unbindUnlock();
             window.clearInterval(fadeTimer);
             audio.pause();
             setUI('paused');
@@ -665,14 +629,14 @@
         });
 
         audio.addEventListener('pause', function () {
-          if (userPaused) setUI('paused');
+          setUI('paused');
         });
 
         audio.addEventListener('play', function () {
           setUI('playing');
         });
 
-        startPlayback(true);
+        setUI('idle');
       })();
     </script>
   </body>

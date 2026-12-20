@@ -627,6 +627,9 @@ dialog::backdrop { background: rgba(20, 22, 30, 0.56); backdrop-filter: blur(8px
   .project-nav a { font-size: 13px; }
   .hero-inner { padding: 38px 20px 16px; }
   .hero h1 { font-size: clamp(54px, 10vw, 74px); letter-spacing: -1px; }
+  .hero-subtitle { width: auto; max-width: 100%; white-space: normal; text-wrap: balance; font-size: clamp(16.5px, 4.4vw, 20px); line-height: 1.45; }
+  .project-lineage { flex-direction: column; gap: 6px; }
+  .lineage-sep { display: none; }
   .section-card { padding: 28px 22px; border-radius: 20px; }
   main .section-card .section-intro > p:last-child { font-size: 15.5px; }
   .project-authors { max-width: 560px; gap: 7px 18px; font-size: 15.5px; }
